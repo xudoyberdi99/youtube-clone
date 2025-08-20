@@ -1,0 +1,6 @@
+export {default as Navbar}  from './navbar/navbar'
+export {default as Main} from './main/main'
+export {default as Channel} from './channel/channel'
+export {default as VideoDetail} from './vedio-detail/vedio-detail.jsx'
+export {default as Search} from './search/search'
+export {default as SearchBar} from './search-bar/search-bar'
