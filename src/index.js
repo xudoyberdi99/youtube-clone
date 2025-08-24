@@ -1,6 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import { Main } from './components/index'
+import { App } from './components/index'
 import { BrowserRouter } from 'react-router-dom'
 import './index.css'
 import '@fontsource/roboto/300.css';
@@ -13,7 +13,7 @@ const root = ReactDOM.createRoot(document.getElementById('root'))
 root.render(
 	<React.StrictMode>
     <BrowserRouter>
-      <Main />
+      <App />
     </BrowserRouter>
 	</React.StrictMode>
 )

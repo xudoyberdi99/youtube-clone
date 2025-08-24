@@ -1,11 +1,12 @@
 import {Routes, Route } from 'react-router-dom'
 import {Box} from '@mui/material'
-import { Main,VideoDetail,Channel,Search } from '../index'
+import { Main,VideoDetail,Channel,Search,Navbar } from '../index'
 
 
 const App = () => {
 	return (
 		<Box>
+			<Navbar />
 			<Routes>
 				<Route path='/' element={<Main/>} />
 				<Route path='/channel/:id' element={<Channel />} />
